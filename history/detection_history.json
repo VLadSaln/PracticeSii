@@ -1,0 +1,117 @@
+[
+  {
+    "id": "9392bc0b-5c96-4803-9251-a37d84e3a7a2",
+    "timestamp": "2026-01-31T00:16:32.174153",
+    "filename": "another-ship-docked-at_40a64e6e.jpg",
+    "results": [
+      {
+        "class": "Cruise",
+        "class_id": 4,
+        "confidence": 0.6526599526405334,
+        "bbox": [
+          0.0,
+          2.0,
+          570.0,
+          500.0
+        ],
+        "x1": 0.0,
+        "y1": 2.0,
+        "x2": 570.0,
+        "y2": 500.0,
+        "width": 570.0,
+        "height": 498.0
+      }
+    ],
+    "total_ships": 1,
+    "original_path": "uploads/another-ship-docked-at_40a64e6e.jpg",
+    "processed_path": "/static/results/result_20260131_001632.jpg"
+  },
+  {
+    "id": "6c20ce5a-2307-4ebd-b83b-9425770f80d3",
+    "timestamp": "2026-01-31T00:17:36.597088",
+    "filename": "23_4f45c833.jpg",
+    "results": [
+      {
+        "class": "Cruise",
+        "class_id": 4,
+        "confidence": 0.5599807500839233,
+        "bbox": [
+          685.0,
+          0.0,
+          1920.0,
+          609.0
+        ],
+        "x1": 685.0,
+        "y1": 0.0,
+        "x2": 1920.0,
+        "y2": 609.0,
+        "width": 1235.0,
+        "height": 609.0
+      }
+    ],
+    "total_ships": 1,
+    "original_path": "uploads/23_4f45c833.jpg",
+    "processed_path": "/static/results/result_20260131_001736.jpg"
+  },
+  {
+    "id": "50a12d7f-0077-4db8-8569-27fcb3e9bc03",
+    "timestamp": "2026-01-31T00:18:03.217824",
+    "filename": "BPK_Severomorsk-550x381_200f2d7c.jpg",
+    "results": [
+      {
+        "class": "DDG",
+        "class_id": 5,
+        "confidence": 0.264446884393692,
+        "bbox": [
+          0.0,
+          0.0,
+          347.0,
+          252.0
+        ],
+        "x1": 0.0,
+        "y1": 0.0,
+        "x2": 347.0,
+        "y2": 252.0,
+        "width": 347.0,
+        "height": 252.0
+      },
+      {
+        "class": "Submarine",
+        "class_id": 8,
+        "confidence": 0.6371949911117554,
+        "bbox": [
+          195.0,
+          258.0,
+          550.0,
+          381.0
+        ],
+        "x1": 195.0,
+        "y1": 258.0,
+        "x2": 550.0,
+        "y2": 381.0,
+        "width": 355.0,
+        "height": 123.0
+      },
+      {
+        "class": "DDG",
+        "class_id": 5,
+        "confidence": 0.8046514987945557,
+        "bbox": [
+          195.0,
+          2.0,
+          550.0,
+          254.0
+        ],
+        "x1": 195.0,
+        "y1": 2.0,
+        "x2": 550.0,
+        "y2": 254.0,
+        "width": 355.0,
+        "height": 252.0
+      }
+    ],
+    "total_ships": 3,
+    "original_path": "uploads/BPK_Severomorsk-550x381_200f2d7c.jpg",
+    "processed_path": "/static/results/result_20260131_001803.jpg"
+  }
+]
