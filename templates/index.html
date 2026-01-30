@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мониторинг судов в порту</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><i class="fas fa-ship"></i> Система мониторинга судов в порту</h1>
+            <p>Использование YOLOv5 для детекции и классификации судов</p>
+        </header>
+
+        <main>
+            <div class="app-container">
+                <!-- Левая панель: Загрузка и обработка -->
+                <div class="left-panel">
+                    <div class="upload-section">
+                        <h2><i class="fas fa-cloud-upload-alt"></i> Загрузка изображения</h2>
+                        <div class="upload-area" id="uploadArea">
+                            <i class="fas fa-file-upload fa-3x"></i>
+                            <p>Перетащите файл сюда или нажмите для выбора</p>
+                            <input type="file" id="fileInput" accept="image/*" hidden>
+                            <button class="btn" onclick="document.getElementById('fileInput').click()">
+                                Выбрать файл
+                            </button>
+                        </div>
+                        <div class="file-info" id="fileInfo"></div>
+                    </div>
+
+                    <div class="controls">
+                        <button class="btn btn-process" id="processBtn" disabled>
+                            <i class="fas fa-play"></i> Запустить обработку
+                        </button>
+                        <button class="btn btn-secondary" onclick="clearHistory()">
+                            <i class="fas fa-trash"></i> Очистить историю
+                        </button>
+                        <button class="btn btn-success" onclick="generateReport()">
+                            <i class="fas fa-file-excel"></i> Скачать отчет Excel
+                        </button>
+                    </div>
+
+                    <div class="results-section" id="resultsSection" style="display: none;">
+                        <h2><i class="fas fa-chart-bar"></i> Результаты</h2>
+                        <div class="stats">
+                            <div class="stat-card">
+                                <h3>Всего судов</h3>
+                                <p id="totalShips">0</p>
+                            </div>
+                            <div class="stat-card">
+                                <h3>Уверенность</h3>
+                                <p id="avgConfidence">0%</p>
+                            </div>
+                        </div>
+                        <div class="class-stats" id="classStats"></div>
+                    </div>
+                </div>
+
+                <!-- Правая панель: Изображения и история -->
+                <div class="right-panel">
+                    <div class="image-section">
+                        <h2><i class="fas fa-image"></i> Изображения</h2>
+                        <div class="image-container">
+                            <div class="image-box">
+                                <h3>Оригинал</h3>
+                                <div class="image-placeholder" id="originalImage">
+                                    <i class="fas fa-image fa-5x"></i>
+                                    <p>Загрузите изображение</p>
+                                </div>
+                            </div>
+                            <div class="image-box">
+                                <h3>Результат обработки</h3>
+                                <div class="image-placeholder" id="processedImage">
+                                    <i class="fas fa-search fa-5x"></i>
+                                    <p>Результат появится здесь</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="history-section">
+                        <h2><i class="fas fa-history"></i> История запросов</h2>
+                        <div class="history-list" id="historyList">
+                            <div class="empty-history">
+                                <i class="fas fa-clock fa-2x"></i>
+                                <p>История обработки пуста</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>Система мониторинга судов &copy; 2024</p>
+        </footer>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
